@@ -1,0 +1,13 @@
+{
+    "id": "koala",
+    "name": "Koala Mode",
+    "version": "0.1.0",
+    "description": "MIDI controller for Koala Sampler with auto-mapped pads and knobs",
+    "author": "Schwung",
+    "ui": "ui.js",
+    "api_version": 1,
+    "component_type": "overtake",
+    "capabilities": {
+        "midi_out": true
+    }
+}
